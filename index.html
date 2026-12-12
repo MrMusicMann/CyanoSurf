@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyanoSurf | Custom Surfboard Art</title>
+<meta name="description" content="CyanoSurf creates hand-painted custom surfboard art. One-off designs for your board.">
+<style>
+:root { --deep: #06283d; --cyan: #16b3c4; --foam: #f4fbfc; --sand: #f2e6d0; --ink: #10222e; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: var(--foam); line-height: 1.6; }
+a { color: inherit; }
+nav { position: fixed; top: 0; width: 100%; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; background: rgba(6,40,61,.85); backdrop-filter: blur(6px); z-index: 10; }
+nav .logo { color: #fff; font-weight: 800; letter-spacing: .08em; text-decoration: none; font-size: 1.2rem; }
+nav .logo span { color: var(--cyan); }
+nav ul { list-style: none; display: flex; gap: 1.5rem; }
+nav ul a { color: #dff6f9; text-decoration: none; font-size: .95rem; }
+nav ul a:hover { color: var(--cyan); }
+header { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 6rem 1.5rem 4rem; color: #fff; background: linear-gradient(180deg, #06283d 0%, #0b4f6c 45%, #16b3c4 100%); position: relative; overflow: hidden; }
+header::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 100%; height: 120px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 120' preserveAspectRatio='none'%3E%3Cpath fill='%23f4fbfc' d='M0,64 C240,120 480,0 720,48 C960,96 1200,16 1440,64 L1440,120 L0,120 Z'/%3E%3C/svg%3E") no-repeat bottom/100% 100%; }
+header h1 { font-size: clamp(2.8rem, 8vw, 5.5rem); letter-spacing: .04em; line-height: 1.05; }
+header h1 span { color: #9ff0f8; }
+header p { max-width: 560px; margin: 1.2rem auto 2rem; font-size: 1.15rem; color: #d7f3f7; }
+.btn { display: inline-block; padding: .85rem 1.8rem; border-radius: 999px; background: #fff; color: var(--deep); font-weight: 700; text-decoration: none; transition: transform .2s; }
+.btn:hover { transform: translateY(-2px); }
+section { padding: 5rem 1.5rem; max-width: 1100px; margin: 0 auto; }
+h2 { font-size: 2.1rem; margin-bottom: .6rem; color: var(--deep); }
+.lead { color: #44606e; max-width: 640px; margin-bottom: 2.5rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1.5rem; }
+.board { aspect-ratio: 1 / 3; border-radius: 50% 50% 45% 45% / 22% 22% 12% 12%; box-shadow: 0 12px 30px rgba(6,40,61,.18); position: relative; transition: transform .3s; }
+.board:hover { transform: translateY(-8px) rotate(-2deg); }
+.board::before { content: ""; position: absolute; top: 6%; bottom: 6%; left: 50%; width: 2px; background: rgba(255,255,255,.35); }
+.b1 { background: linear-gradient(160deg, #16b3c4, #06283d); }
+.b2 { background: repeating-linear-gradient(170deg, #f2e6d0 0 18px, #16b3c4 18px 30px, #f4fbfc 30px 42px); }
+.b3 { background: radial-gradient(circle at 50% 35%, #ffcf6b 0 18%, #ff7a59 19% 32%, #0b4f6c 33%); }
+.b4 { background: linear-gradient(200deg, #9ff0f8, #16b3c4 40%, #2a2f6b); }
+.b5 { background: conic-gradient(from 200deg at 50% 60%, #06283d, #16b3c4, #f2e6d0, #06283d); }
+.caption { text-align: center; font-size: .9rem; margin-top: .6rem; color: #44606e; }
+.about { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 3rem; align-items: center; }
+.about-card { background: var(--sand); border-radius: 18px; padding: 2rem; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem; }
+.step { background: #fff; border-radius: 16px; padding: 1.8rem; border-top: 4px solid var(--cyan); box-shadow: 0 6px 18px rgba(6,40,61,.06); }
+.step .num { font-weight: 800; color: var(--cyan); font-size: 1.4rem; }
+.step h3 { margin: .3rem 0 .5rem; color: var(--deep); }
+.contact { background: var(--deep); color: #fff; text-align: center; border-radius: 24px; margin-bottom: 4rem; }
+.contact h2 { color: #fff; }
+.contact p { color: #bfe9ee; margin: 0 auto 2rem; max-width: 520px; }
+footer { text-align: center; padding: 2rem; color: #6b8794; font-size: .85rem; }
+@media (max-width: 600px) { nav ul { gap: .9rem; } nav ul a { font-size: .85rem; } }
+</style>
+</head>
+<body>
+<nav>
+<a class="logo" href="#">CYANO<span>SURF</span></a>
+<ul>
+<li><a href="#work">Work</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#process">Process</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<header>
+<h1>CYANO<span>SURF</span></h1>
+<p>Hand-painted custom surfboard art. One-of-a-kind designs, made for your board and the way you ride.</p>
+<a class="btn" href="#contact">Commission a board</a>
+</header>
+<section id="work">
+<h2>Recent work</h2>
+<p class="lead">A few recent boards. Swap these placeholders for photos of your own work.</p>
+<div class="gallery">
+<div><div class="board b1"></div><p class="caption">Deep Water</p></div>
+<div><div class="board b2"></div><p class="caption">Shoreline Stripes</p></div>
+<div><div class="board b3"></div><p class="caption">Golden Hour</p></div>
+<div><div class="board b4"></div><p class="caption">Glass Off</p></div>
+<div><div class="board b5"></div><p class="caption">Riptide</p></div>
+</div>
+</section>
+<section id="about">
+<div class="about">
+<div>
+<h2>About CyanoSurf</h2>
+<p class="lead">Every board tells a story. CyanoSurf turns blank foam and glass into art you can ride, with designs inspired by the ocean, the coast and the people who live for it.</p>
+</div>
+<div class="about-card">
+<p><strong>What we do</strong></p>
+<p>Custom paintwork on new and used boards, logo and team designs, and gift commissions. Shortboards, longboards, fish and everything in between.</p>
+</div>
+</div>
+</section>
+<section id="process">
+<h2>How it works</h2>
+<p class="lead">From idea to finished board in four steps.</p>
+<div class="steps">
+<div class="step"><div class="num">01</div><h3>Share your idea</h3><p>Tell us about your board, your style and any inspiration.</p></div>
+<div class="step"><div class="num">02</div><h3>Approve the sketch</h3><p>We send a design mockup and tweak it until it feels right.</p></div>
+<div class="step"><div class="num">03</div><h3>We paint</h3><p>Your design is hand-painted and sealed to handle salt and sun.</p></div>
+<div class="step"><div class="num">04</div><h3>Paddle out</h3><p>Pick up your board or have it shipped, ready to ride.</p></div>
+</div>
+</section>
+<section id="contact" class="contact">
+<h2>Let's design your board</h2>
+<p>Have a board that needs some art? Get in touch with your idea and we'll get back to you with a quote.</p>
+<a class="btn" href="mailto:hello@example.com?subject=CyanoSurf%20commission">Email us</a>
+</section>
+<footer>&copy; 2026 CyanoSurf. Custom surfboard art.</footer>
+</body>
+</html>
