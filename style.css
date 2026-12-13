@@ -103,7 +103,11 @@ h3 { font-size: 1.35rem; font-weight: 500; }
 .step .num { font-family: var(--serif); font-size: 1.8rem; color: var(--prussian); line-height: 1; }
 .step h3 { margin-bottom: .6rem; }
 .step p { color: var(--muted); max-width: 440px; }
-.step img { width: 100%; }
+.step-media { display: grid; gap: .75rem; }
+.step-media.two { grid-template-columns: 1fr 1fr; }
+.step-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--paper-deep); }
+.step-media.two img { aspect-ratio: 1 / 1; }
+.step-media.tall img { aspect-ratio: 4 / 5; max-width: 440px; }
 .details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 1200px; margin: 0 auto; padding: 0 2rem 6rem; }
 .details figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 .details figcaption { font-size: .85rem; color: var(--muted); margin-top: .6rem; }
